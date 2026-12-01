@@ -1,98 +1,113 @@
-*{
+* {
   margin: 0;
   padding: 0;
 }
 
-body{
-  font-family:Arial, Helvetica, sans-serif;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
   background-color: #0f172a;
   color: #f8fafc;
   min-height: 100vh;
 }
 
-.here{
+
+.hero {
   text-align: center;
   padding: 48px 20px 28px;
 }
-.hero span{
+
+
+.hero span {
   display: inline-block;
   background: #facc15;
   color: #1f2937;
   padding: 8px 14px;
   border-radius: 999px;
-  font-weight:700;
+  font-weight: 700;
   margin-bottom: 16px;
 }
 
-.hero h1{
+
+.hero h1 {
   font-size: 38px;
-  margin-botton:12px;
+  margin-bottom: 12px;
 }
 
-.hero p{
-  color:#cbd5e1;
-  line-height:1.5;
+
+.hero p {
+  color: #cbd5e1;
+  line-height: 1.5;
 }
 
-.planos-container{
-  max-width:1080px;
-  margin:0 auto;
-  padding:24px;
-  display:grid;
-  grid-templete-columns: repeat(3, 1fr);
+
+.plans-container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 
-.plan.card{
+
+.plan-card {
   background: #ffffff;
   color: #111827;
-  barder-radiuns: 20px;
+  border-radius: 20px;
   padding: 28px;
   box-shadow: 0 18px 3px rgba(0, 0, 0, 0.25);
   display: flex;
-  flex-directin: colum;
-  men-height: 360px;
+  flex-direction: column;
+  min-height: 36px;
 }
 
-.plan-card-highlighted{
-  trensform: translateY(-10px);
+
+.plan-card.highlighted {
+  transform: translateY(-10px);
   border: 4px solid #facc15;
 }
 
-.plan-card h2{
-  font-size:32px;
-  font-weigth:800;
+
+.plan-card p {
+  font-size: 32px;
+  font-weight: 800;
   color: #2563eb;
   margin-bottom: 28px;
-  flex:1;
-}
-
-ul{
-  list-stylr: nome;
-  margin-bottom:28px;
   flex: 1;
 }
 
-li{
+
+ul {
+  list-style: none;
+  margin-bottom: 28px;
+  flex: 1;
+}
+
+
+li {
   padding: 10px 0;
   border-bottom: 1px solid #e5e7eb;
 }
 
-button{
+
+button {
   background: #2563eb;
   color: #ffffff;
   padding: 12px;
   border-radius: 12px;
-  border: nome;
+  border: none;
   cursor: pointer;
-  font-weigth: 700;
+  font-weight: 700;
 }
 
-button:hover{
-background: #1d4ed8;
+
+button:hover {
+  background: #1d4ed8;
 }
 
-.selected-message{
+
+.selected-message {
   max-width: 900px;
   margin: 10px auto 40px;
   padding: 20px;
@@ -100,15 +115,17 @@ background: #1d4ed8;
   background: #1e293b;
   color: #f8fafc;
   border: 1px solid #334155;
-  text-align: 700;
+  text-align: center;
+  font-weight: 700;
   line-height: 1.5;
 }
 
-@media (max-width: 828px){
+
+@media (max-width: 828px) {
   .plans-container {
-    grid-templete-colums: 1fr;
+    grid-template-columns: 1fr;
   }
-  .plan-card.highlighted{
-    transform: nome;
+  .plan-card.highlighted {
+    transform: none;
   }
 }

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="style.css" />
     <title>Exercício 5 - Planos de Assinatura</title>
   </head>
   <body>
@@ -14,7 +14,7 @@
     </header>
     <main class="plans-container">
       <article class="plan-card">
-        <h2>Padrão</h2>
+        <h2>Básico</h2>
         <p class="price">R$19,90</p>
         <ul>
           <li>Acesso individual</li>
@@ -22,6 +22,16 @@
           <li>Catálogo essencial</li>
         </ul>
         <button type="button" data-plano="basico">Selecionar</button>
+      </article>
+      <article class="plan-card">
+        <h2>Padrão</h2>
+        <p class="price">R$29,90</p>
+        <ul>
+          <li>Até 2 telas</li>
+          <li>Qualidade HD</li>
+          <li>Catálogo completo</li>
+        </ul>
+        <button type="button" data-plano="padrao">Selecionar</button>
       </article>
       <article class="plan-card">
         <h2>Premium</h2>
@@ -35,10 +45,10 @@
       </article>
     </main>
     <section id="mensagemPlano" class="selected-message">
-      Escolha um plano para visualizar um os benefícios.
+      Escolha um plano para visualizar um dos benefícios.
     </section>
+    <script src="scripts.js"></script>
   </body>
 </html>
-
 
 

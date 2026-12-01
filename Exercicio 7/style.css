@@ -112,7 +112,7 @@ footer {
 
 body.dark-theme {
   background: #020617;
-  color: f8fafc;
+  color: #f8fafc;
 }
 
 body.dark-theme .institucional-card {
@@ -144,9 +144,11 @@ body.dark-theme .tag {
   .features {
     grid-template-columns: 1fr;
   }
+
   h1 {
     font-size: 32px;
   }
+
   .topbar {
     flex-direction: column;
     gap: 16px;

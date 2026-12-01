@@ -12,12 +12,13 @@ formConsumo.addEventListener('submit', function (event) {
 
 
   if (valorUnitario <= 0 || quantidade <= 0) {
-    resultado.textContent = 'Preencha os campos com o valor maior que zero'
+    resultado.textContent = 'Preencha os campos com o valor maior que zero';
+    return;
   }
   const total = valorUnitario * quantidade
 
 
-  resultado.textContent = `O valor estimado mensal é R$ ${total.toFixed(2).replece('.', ',')}`
+  resultado.textContent = `O valor estimado mensal é R$ ${total.toFixed(2).replace('.', ',')}`
   resultado.classList.add('sucsess')
 })
 

@@ -4,14 +4,12 @@
   padding: 0;
 }
 
-
 body {
   font-family: Arial, Helvetica, sans-serif;
   background: linear-gradient(135deg, #e0f2fe, #fff7ed);
   min-height: 100vh;
   color: #07172a;
 }
-
 
 .pagina-temperatura {
   min-height: 100vh;
@@ -21,7 +19,6 @@ body {
   padding: 24px;
 }
 
-
 .converter-card {
   width: 100%;
   max-width: 480px;
@@ -30,7 +27,6 @@ body {
   padding: 34px;
   box-shadow: 0 22px 45px rgba(15, 23, 42, 0.14);
 }
-
 
 .simbolo {
   width: 70px;
@@ -46,19 +42,16 @@ body {
   margin-bottom: 18px;
 }
 
-
 h1 {
   font-size: 28px;
   margin-bottom: 10px;
 }
-
 
 header p {
   color: #475569;
   line-height: 1.5;
   margin-bottom: 20px;
 }
-
 
 .formula {
   background: #f0f9ff;
@@ -70,13 +63,11 @@ header p {
   font-weight: 700;
 }
 
-
 label {
   display: block;
   font-weight: 700;
   margin-bottom: 8px;
 }
-
 
 input {
   width: 100%;
@@ -86,7 +77,6 @@ input {
   font-size: 16px;
   margin-bottom: 16px;
 }
-
 
 button {
   width: 100%;
@@ -100,12 +90,10 @@ button {
   transition: 0.2s;
 }
 
-
 button:hover {
   background: #c2410c;
-  transform: translateY(-20px);
+  transform: translateY(-2px);
 }
-
 
 .result {
   margin-top: 20px;
@@ -117,18 +105,14 @@ button:hover {
   line-height: 1.5;
 }
 
-
-.result:success {
-  background: #65b1d8;
-  color: white;
-  border-color: #0284c7;
+.result.success {
+  background: #ecfdf5;
+  color: #166534;
+  border-color: #86efac;
 }
 
-
-.result:error {
+.result.error {
   background: #fef2f2;
   color: #991b1b;
   border-color: #fecaca;
 }
-
-

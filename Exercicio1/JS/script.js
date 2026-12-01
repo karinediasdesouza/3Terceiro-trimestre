@@ -10,7 +10,7 @@ botaoAtualizar.addEventListener('click', function () {
 
 
   const textoApresentacao =
-    'Olá, meu nome é ${nome}, tenho ${idade} anos, estudo no ${curso} e mopro em ${cidade}.'
+    `Olá, meu nome é ${nome}, tenho ${idade} anos, estudo no ${curso} e mopro em ${cidade}.`
 
 
   apresentacao.textContent = textoApresentacao

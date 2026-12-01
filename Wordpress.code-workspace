@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../../Wordpress"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ProgWeb.2026.Karine"
+	}
+}
