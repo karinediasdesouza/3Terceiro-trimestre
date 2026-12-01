@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercicio 04 - Classificação de Notas</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="school-painel">
+        <header>
+          <span class="label">Sistema Academico</span>
+          <h1>Classificação de Desempenho</h1>
+          <p>
+            Digite uma nota entre 0 e 100 para classificar o desempenho do
+            aluno.
+          </p>
+        </header>
+        <div class="grade-form">
+          <label for="nota">Nota final:</label>
+          <input
+            type="number"
+            id="nota"
+            min="0"
+            max="100"
+            placeholder="Ex.:85"
+          />
+          <button id="btnClassificar" type="button">Classificar</button>
+        </div>
+        <div id="resultado" class="result">
+          A classificacação do aluno aparecerá aqui.
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Faixa</th>
+              <th>Classificação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>90 a 100</td>
+              <td>Excelente</td>
+            </tr>
+            <tr>
+              <td>70 a 89</td>
+              <td>Bom</td>
+            </tr>
+            <tr>
+              <td>50 a 69</td>
+              <td>Regular</td>
+            </tr>
+            <tr>
+              <td>0 a 49</td>
+              <td>Insuficiente</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <script src="JS/script.js"></script>
+  </body>
+</html>
+
+

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <title>Exercício 2 - Calculadora de Consumo</title>
+  </head>
+  <body>
+    <main class="container">
+      <section class="calculador-card">
+        <span class="tag">Ferramenta Corporativa</span>
+        <h1>Calculadora de Consumo</h1>
+        <header>
+          <p>
+            Informe o valor unitário e a quantidade consumida para estimar o
+            custo mensal
+          </p>
+        </header>
+        <form id="formConsumo">
+          <label for="valorUnitario">Valor unitário</label>
+          <input
+            id="valorUnitario"
+            type="number"
+            min="0"
+            step="0.01"
+            placeholder="Ex.: 5.50"
+          />
+          <label for="quantidade">Quantidade consumida</label>
+          <input
+            id="quantidade"
+            type="number"
+            min="0"
+            step="0.01"
+            placeholder="Ex.: 30"
+          />
+          <button type="submit">Calcular</button>
+        </form>
+        <div id="resultado" class="result-box">
+          O resultado será exibido aqui.
+        </div>
+      </section>
+    </main>
+    <script src="JS/script.js"></script>
+  </body>
+</html>
+
+

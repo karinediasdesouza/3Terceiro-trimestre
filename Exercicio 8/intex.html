@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ex8 - Central de atendimento</title>
+    <link rel="stylesheet" href="/3Trimestre/ex8/style.css" />
+  </head>
+  <body>
+    <!doctype html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Exercício 8 - Central de Atendimento</title>
+        <link rel="stylesheet" href="style.css" />
+      </head>
+      <body>
+        <main class="support-page">
+          <section class="support-card">
+            <div class="header-ara">
+              <sapn class="badge"> Atendimento Oline</sapn>
+              <h1>Central de Atendimento</h1>
+              <p>Preencha os dados abaixo para registrar uma solicitação.</p>
+            </div>
+            <form id="formAtendimento">
+              <label for="nome">Nome Completo</label>
+              <input id="nome" type="text" placeholder="Digite seu Nome" />
+              <label for="email">E-mail</label>
+              <input id="email" type="email" placeholder="Digite seu e-mail" />
+              <label for="motivo">Motivo do Contato</label>
+              <select id="motivo">
+                <option value="Suporte">Suporte Técnico</option>
+                <option value="financeiro">Financeiro</option>
+                <option value="duvidas">Dúvidas gerais</option>
+              </select>
+
+              <button type="submit">Enviar solicitação</button>
+            </form>
+            <div id="mensagemFinal" class="response-card">
+              Sua mensagem de confirmação será exibida aqui.
+            </div>
+          </section>
+        </main>
+        <script src="script.js"></script>
+      </body>
+    </html>
+
+    <script src="script.js"></script>
+  </body>
+</html>
